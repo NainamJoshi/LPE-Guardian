@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "dataset_name": "LPE Guardian kernel vulnerability references",
+  "record_schema": {
+    "cve_id": "string",
+    "description": "string",
+    "affected_distribution": "distribution ID; optional affected_distributions may be used",
+    "affected_distribution_versions": "optional list of distribution release IDs",
+    "affected_package": "package name or trailing-asterisk prefix; optional affected_packages may be used",
+    "affected_versions": "list of {introduced, fixed} Debian package-version ranges",
+    "fixed_version": "string or null",
+    "severity": "CRITICAL, HIGH, MEDIUM, LOW or INFO",
+    "official_reference": "official advisory URL",
+    "remediation": "string",
+    "last_verified": "ISO date"
+  },
+  "records": [],
+  "last_updated": null,
+  "source_policy": [
+    "Include only verified records from official distribution security advisories or the CVE Program.",
+    "Use distribution package versions and fixed-version data when available; upstream uname ranges alone are insufficient.",
+    "An empty records list means no verified advisory records are bundled, not that the host is secure."
+  ],
+  "sources": [
+    {"name": "Debian Security Tracker", "url": "https://security-tracker.debian.org/tracker/"},
+    {"name": "Ubuntu Security Notices", "url": "https://ubuntu.com/security/notices"},
+    {"name": "NVD", "url": "https://nvd.nist.gov/"}
+  ]
+}
